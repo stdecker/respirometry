@@ -5,7 +5,7 @@ description: Analyze high-resolution respirometry and mitochondrial bioenergetic
 
 # respirometry
 
-Analyze mitochondrial bioenergetics data and get it to the point where it can go in a figure or a Methods section. Stephen's main platform is the Oroboros O2k (DatLab), in permeabilized tissue and isolated mitochondria, typically kidney and skeletal muscle, with ATP production and P/O work alongside.
+Analyze mitochondrial bioenergetics data and get it to the point where it can go in a figure or a Methods section. The platform this is written around is the Oroboros O2k (DatLab), in permeabilized tissue or isolated mitochondria, with ATP production and P/O work alongside.
 
 Follow `lgtm` (change what was asked, report what matters, keep it short) and `beep-boop-not` for any prose.
 
@@ -17,7 +17,7 @@ Before touching numbers, establish:
 
 - **Platform and file type.** DatLab `.DLD` is a proprietary binary — you can't read it directly, and neither can Python or R. The analysis has to run on what DatLab exported (usually an `.xlsx` or `.csv` of marked steady-state rates, or a full time-series export). If only `.DLD` files exist, say so and ask for the export rather than guessing; DatLab exports marks via **File > Export > Marks to Text/Excel**.
 - **Preparation.** Permeabilized fibers or tissue, isolated mitochondria, intact cells, or homogenate. This decides which QC tests apply and what the units mean.
-- **The SUIT protocol actually run**, in order, with the substrate, uncoupler and inhibitor at each step. Don't assume a standard protocol — ask or read it off the marks. Stephen's kidney and muscle work has used PGM → PGMD → PGMDS → FCCP sequences, but the states vary by experiment and the mark names in the export are the ground truth.
+- **The SUIT protocol actually run**, in order, with the substrate, uncoupler and inhibitor at each step. Don't assume a standard protocol — ask or read it off the marks. Protocols of this kind commonly run PGM → PGMD → PGMDS → FCCP sequences, but the states vary by experiment and the mark names in the export are the ground truth.
 - **The normalizer**: protein (BCA), wet weight, CS activity, cell count, mtDNA. Which one, and where those values live.
 - **Design**: n, what n *is* (animals, not chambers — two chambers from one animal are not n = 2), groups, cohorts, sex, whether runs were blinded or randomized across chambers and days.
 
@@ -56,7 +56,7 @@ Say what the error bars are, report precise P values rather than thresholds, and
 
 ## Step 5: Plots
 
-Stephen's house style for these figures, taken from his existing R analyses: `theme_prism()` with `scale_fill_prism()`, mean ± SEM bars with black outlines, individual points over the bars via `geom_beeswarm`, states on the x axis dodged by group, dashed vertical separators between states, y axis expanded from zero with explicit breaks, and the axis label as a plotmath expression (*J*O₂, pmol O₂/sec/mg protein). `assets/jo2_plot_template.R` is that figure as a working template — start from it rather than rebuilding it.
+A publication style that works well for these figures: `theme_prism()` with `scale_fill_prism()`, mean ± SEM bars with black outlines, individual points over the bars via `geom_beeswarm`, states on the x axis dodged by group, dashed vertical separators between states, y axis expanded from zero with explicit breaks, and the axis label as a plotmath expression (*J*O₂, pmol O₂/sec/mg protein). `assets/jo2_plot_template.R` is that figure as a working template — start from it rather than rebuilding it.
 
 Two notes on it. Faceting by cohort next to the combined panel is a useful diagnostic and usually not the final figure. And `stat_compare_means` draws a convenient default comparison that often isn't the model you actually fit in Step 4 — if the reported statistic and the plotted statistic differ, fix the plot to match the model.
 

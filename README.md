@@ -10,7 +10,7 @@ The reason it exists is that a respirometry number depends as much on the denomi
 2. Normalizes to the field's units and keeps raw alongside normalized, flagging the things that quietly wreck a dataset — background correction, protein assay provenance, mixed normalizers across panels.
 3. Runs QC and reports what failed: outer membrane integrity, coupling, oxygen limitation, chamber and day effects, whether marked intervals were actually at steady state.
 4. Uses a model that respects chambers-within-animal and repeated states rather than a grid of t-tests.
-5. Plots in house style and supplies the values a Methods section needs.
+5. Plots in a consistent publication style and supplies the values a Methods section needs.
 
 DatLab `.DLD` files are a proprietary binary format that neither Python nor R can read. The skill says so and asks for the DatLab mark export rather than pretending otherwise.
 
@@ -32,4 +32,14 @@ DatLab `.DLD` files are a proprietary binary format that neither Python nor R ca
 
 ## Status
 
-Built from existing O2k analyses rather than tested end to end. The R template is bracket-balanced but hasn't been run, since R isn't installed on the machine it was written on.
+Built from working O2k analyses rather than tested end to end. The R template is bracket-balanced but hasn't been run, since R isn't installed on the machine it was written on.
+
+## License
+
+Copyright (C) 2026 Stephen Decker
+
+Licensed under the GNU General Public License v3.0. See [LICENSE](LICENSE).
+
+You may use, modify and redistribute this, including commercially. Derivative
+works must carry the same license and keep this notice, so the credit and the
+freedoms travel together.

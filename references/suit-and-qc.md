@@ -1,6 +1,6 @@
 # SUIT states, derived ratios and QC
 
-**Written from memory on 2026-12-11 and not verified against primary sources.** Treat every concentration, threshold and criterion below as a prompt to check, not as the authority. Verify against the Oroboros MiPNet protocols (`https://wiki.oroboros.at/`, and the MiPNet PDFs in Box under `PhD Files/LayecLab/O2K/`), the Gnaiger *Mitochondrial Pathways and Respiratory Control* blue book, and the lab's own SOP (`Box/FunaiLab/Protocols/Protocols from Funai Lab/SOP for running an O2K Experiment.docx`). When you confirm an item, replace it here with the source and date.
+**Written from memory on 2026-12-11 and not verified against primary sources.** Treat every concentration, threshold and criterion below as a prompt to check, not as the authority. Verify against the Oroboros MiPNet protocols (`https://wiki.oroboros.at/`), the Gnaiger *Mitochondrial Pathways and Respiratory Control* blue book, and the lab's own written SOP for the instrument. When you confirm an item, replace it here with the source and date.
 
 ## Coupling states
 

@@ -1,7 +1,7 @@
-# JO2 figure template - Stephen's house style for O2k respirometry panels.
+# JO2 figure template - a publication style for O2k respirometry panels.
 #
-# Derived from his existing analyses (Adenine Diet, HF-HS Bl6N). Edit the
-# CONFIG block; the plotting code below it should rarely need changing.
+# Edit the CONFIG block; the plotting code below it should rarely need
+# changing.
 #
 # Expects a wide data frame with one row per chamber/animal and one column per
 # respiratory state, plus grouping columns. Pivots to long internally.
